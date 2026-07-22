@@ -1,0 +1,267 @@
+/*=====================================
+    MODA A TU MEDIDA
+    style.css
+======================================*/
+
+/* Google Fonts
+Montserrat -> Títulos
+Open Sans -> Texto
+*/
+
+/*=============== VARIABLES ===============*/
+
+:root{
+
+    --azul:#0B2345;
+    --dorado:#C89B3C;
+    --blanco:#FFFFFF;
+    --gris:#F5F5F5;
+    --texto:#444;
+
+}
+
+/*=============== RESET ===============*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Open Sans',sans-serif;
+    background:var(--blanco);
+    color:var(--texto);
+    line-height:1.7;
+
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+
+}
+
+section{
+
+    padding:80px 0;
+
+}
+
+h1,h2,h3{
+
+    font-family:'Montserrat',sans-serif;
+    color:var(--azul);
+
+}
+
+/*=============== HEADER ===============*/
+
+.header{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+
+    background:#fff;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 8%;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+
+    z-index:1000;
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+}
+
+.logo img{
+
+    width:60px;
+
+}
+
+.logo h2{
+
+    font-size:20px;
+
+    color:var(--azul);
+
+}
+
+nav ul{
+
+    display:flex;
+    gap:35px;
+
+}
+
+nav a{
+
+    color:var(--azul);
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+nav a:hover,
+nav .active{
+
+    color:var(--dorado);
+
+}
+
+.menu-btn{
+
+    display:none;
+
+    font-size:28px;
+
+    color:var(--azul);
+
+    cursor:pointer;
+
+}
+
+/*=============== HERO ===============*/
+
+.hero{
+
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(11,35,69,.70),
+    rgba(11,35,69,.70)),
+    url("https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1600&q=80");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.hero-text{
+
+    max-width:750px;
+
+}
+
+.hero h1{
+
+    color:#fff;
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    color:#fff;
+
+    font-size:20px;
+
+    margin-bottom:35px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:var(--dorado);
+
+    color:#fff;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    transition:.35s;
+
+}
+
+.btn:hover{
+
+    background:var(--azul);
+
+    transform:translateY(-3px);
+
+}
+/* =============== ANIMACIONES SCROLL REVEAL =============== */
+.reveal-hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =============== MENÚ HAMBURGUESA EN MÓVILES =============== */
+@media (max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    nav ul {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #ffffff;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+        gap: 20px;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        display: none;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+}

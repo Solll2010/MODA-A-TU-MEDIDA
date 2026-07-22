@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cotización | MODA A TU MEDIDA - Confección Textil en Chupaca</title>
+
+    <meta name="description" content="Solicita tu cotización en línea para confección de ternos, uniformes escolares, empresariales, cortinas y prendas a medida en MODA A TU MEDIDA Chupaca.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .quote-form-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            border-top: 5px solid var(--dorado);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            color: var(--azul);
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 12px 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 15px;
+            outline: none;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--dorado);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .btn-submit {
+            background-color: #25D366;
+            color: #ffffff;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: #1eb954;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        <img src="logo2.jpeg" alt="Moda a tu Medida">
+        <h2>MODA A TU MEDIDA</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="cotizacion.html" class="active">Cotización</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+</header>
+
+<!-- ================= BANNER COTIZACIÓN ================= -->
+
+<section class="hero-page" style="background: linear-gradient(rgba(11,35,69,.80), rgba(11,35,69,.80)), url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat; padding: 140px 20px 60px; text-align: center; color: #fff;">
+
+    <div class="container">
+        <h1 style="color: #fff; font-size: 42px; margin-bottom: 10px;">Solicitar Cotización</h1>
+        <p style="font-size: 18px; color: var(--dorado); font-weight: 600;">Completa los datos y nos pondremos en contacto contigo de inmediato</p>
+    </div>
+
+</section>
+
+<!-- ================= FORMULARIO DE COTIZACIÓN ================= -->
+
+<section class="quote-section" style="background-color: var(--gris); padding: 60px 0;">
+
+    <div class="container">
+
+        <div class="quote-form-container">
+
+            <h2 style="text-align: center; font-size: 28px; margin-bottom: 10px; color: var(--azul);">Formulario de Pedido</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 30px; font-size: 14px;">
+                Ingresa los detalles de la prenda o servicio que necesitas. Al enviar, serás redirigido a WhatsApp para coordinar los detalles.
+            </p>
+
+            <form id="form-cotizacion">
+
+                <div class="form-row">
+                    <!-- Nombre Completo -->
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo *</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                    </div>
+
+                    <!-- Correo Electrónico -->
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <!-- Teléfono -->
+                    <div class="form-group">
+                        <label for="telefono">Número Telefónico / WhatsApp *</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej. 972566158" required>
+                    </div>
+
+                    <!-- Tipo de Producto / Servicio -->
+                    <div class="form-group">
+                        <label for="producto">Tipo de Producto / Servicio *</label>
+                        <select id="producto" name="producto" required>
+                            <option value="" disabled selected>Seleccione una opción</option>
+                            <option value="Ternos (Dama / Caballero)">Ternos para Dama / Caballero</option>
+                            <option value="Uniformes Escolares">Uniformes Escolares</option>
+                            <option value="Uniformes Empresariales">Uniformes Empresariales</option>
+                            <option value="Guardapolvos">Guardapolvos</option>
+                            <option value="Buzos Deportivos">Buzos Deportivos</option>
+                            <option value="Cortinas y Decoración">Cortinas</option>
+                            <option value="Costura Personalizada">Costura Personalizada</option>
+                            <option value="Arreglos de Prendas">Arreglos de Prendas</option>
+                            <option value="Otro Servicio">Otro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <!-- Cantidad -->
+                    <div class="form-group">
+                        <label for="cantidad">Cantidad Estimada</label>
+                        <input type="number" id="cantidad" name="cantidad" min="1" value="1" placeholder="Ej. 1, 10, 50">
+                    </div>
+
+                    <!-- Fecha Requerida -->
+                    <div class="form-group">
+                        <label for="fecha">Fecha Requerida de Entrega</label>
+                        <input type="date" id="fecha" name="fecha">
+                    </div>
+                </div>
+
+                <!-- Descripción del Pedido -->
+                <div class="form-group">
+                    <label for="mensaje">Descripción del Pedido / Detalle de la prenda</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Especifica detalles como colores, tipo de tela, tallas o cualquier requerimiento especial..."></textarea>
+                </div>
+
+                <!-- Botón de Envío -->
+                <button type="submit" class="btn-submit">
+                    <i class="fa-brands fa-whatsapp" style="font-size: 20px;"></i>
+                    Enviar Cotización por WhatsApp
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= AUTO SELECCIÓN DE SERVICIO VÍA URL ================= -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Permite preseleccionar el servicio en el select si se accede desde la página de Servicios
+        const urlParams = new URLSearchParams(window.location.search);
+        const servicioParam = urlParams.get('servicio');
+
+        if (servicioParam) {
+            const selectProducto = document.getElementById('producto');
+            if (selectProducto) {
+                for (let option of selectProducto.options) {
+                    if (option.value.toLowerCase().includes(servicioParam.toLowerCase())) {
+                        option.selected = true;
+                        break;
+                    }
+                }
+            }
+        }
+    });
+</script>
+
+<!-- ================= WHATSAPP FLOTANTE ================= -->
+
+<a href="https://wa.me/51972566158" class="whatsapp" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>MODA A TU MEDIDA</h3>
+
+    <p>Confeccionamos tu estilo, a tu medida.</p>
+
+    <p>Jr. Puno S/N - Santa Rosa - Chupaca</p>
+
+    <p>WhatsApp: 972 566 158</p>
+
+    <p>© 2025 Todos los derechos reservados.</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

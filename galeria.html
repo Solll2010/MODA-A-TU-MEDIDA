@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galería | MODA A TU MEDIDA - Confección Textil en Chupaca</title>
+
+    <meta name="description" content="Explora la galería de trabajos y prendas confeccionadas por MODA A TU MEDIDA en Chupaca. Ternos, uniformes, cortinas y trabajos a medida.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Estilos específicos para los botones de filtrado de galería */
+        .filter-btn {
+            background-color: var(--gris);
+            color: var(--azul);
+            border: 2px solid var(--azul);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 14px;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active-filter {
+            background-color: var(--azul);
+            color: #ffffff;
+        }
+
+        .gallery-grid-category {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            height: 250px;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(11, 35, 69, 0.6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            color: #fff;
+            font-size: 24px;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="logo">
+        <img src="logo2.jpeg" alt="Moda a tu Medida">
+        <h2>MODA A TU MEDIDA</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="galeria.html" class="active">Galería</a></li>
+            <li><a href="cotizacion.html">Cotización</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+</header>
+
+<!-- ================= BANNER GALERÍA ================= -->
+
+<section class="hero-page" style="background: linear-gradient(rgba(11,35,69,.80), rgba(11,35,69,.80)), url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat; padding: 140px 20px 60px; text-align: center; color: #fff;">
+
+    <div class="container">
+        <h1 style="color: #fff; font-size: 42px; margin-bottom: 10px;">Galería de Trabajos</h1>
+        <p style="font-size: 18px; color: var(--dorado); font-weight: 600;">Muestra de nuestra calidad, acabados y experiencia textil</p>
+    </div>
+
+</section>
+
+<!-- ================= GALERÍA DE TRABAJOS ================= -->
+
+<section class="gallery-section">
+
+    <div class="container">
+
+        <!-- Botones de Filtrado -->
+        <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-bottom: 40px;" id="filter-buttons">
+            <button class="filter-btn active-filter" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="ternos">Ternos</button>
+            <button class="filter-btn" data-filter="uniformes">Uniformes</button>
+            <button class="filter-btn" data-filter="cortinas">Cortinas</button>
+            <button class="filter-btn" data-filter="personalizado">Personalizados</button>
+        </div>
+
+        <!-- Malla de Galería (Grid) -->
+        <div class="gallery-grid gallery-grid-category">
+
+            <!-- Ítem 1 -->
+            <div class="gallery-item category-ternos">
+                <img src="https://m.media-amazon.com/images/I/71MTAKkOXVL.jpg" alt="Terno Elegante para Caballero">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+
+            <!-- Ítem 2 -->
+            <div class="gallery-item category-uniformes">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgSgeWRx4PNQwiOt9DaiI-_bIsykw-uKn25gd-Q5Nd2amJGCH-f2F3PGA1&s=10" alt="Uniforme Escolar Completo">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+
+            <!-- Ítem 3 -->
+            <div class="gallery-item category-ternos">
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80" alt="Saco Formal de Dama">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+
+            <!-- Ítem 4 -->
+            <div class="gallery-item category-cortinas">
+                <img src="https://i.pinimg.com/originals/0b/5f/be/0b5fbeb939fffc4156bd5ccbba701dd8.jpg" alt="Cortinas Elegantes sobre Medida">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+
+            <!-- Ítem 5 -->
+            <div class="gallery-item category-uniformes">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HkJHndwif7So95SLzY6cbijDCgGI4XCl6ozoNvnROOnnjyairIyqCnA&s=10" alt="Uniforme Corporativo Empresarial">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+
+            <!-- Ítem 6 -->
+            <div class="gallery-item category-personalizado">
+                <img src="https://sc04.alicdn.com/kf/H6cfb59d654d0484488b58de8d805c0f3L.jpg" alt="Costura y Acabado a la Medida">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+
+            <!-- Ítem 7 -->
+            <div class="gallery-item category-uniformes">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=600&q=80" alt="Buzo Deportivo Institucional">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+
+            <!-- Ítem 8 -->
+            <div class="gallery-item category-personalizado">
+                <img src="https://i.pinimg.com/474x/ec/89/35/ec893544934213929e15a79bc79fc758.jpg" alt="Detalle de Arreglos e Hilos">
+                <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Script para el filtrado dinámico de la galería -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active-filter'));
+                btn.classList.add('active-filter');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    if (filterValue === 'all' || item.classList.contains(`category-${filterValue}`)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    });
+</script>
+
+<!-- ================= WHATSAPP FLOTANTE ================= -->
+
+<a href="https://wa.me/51972566158" class="whatsapp" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>MODA A TU MEDIDA</h3>
+
+    <p>Confeccionamos tu estilo, a tu medida.</p>
+
+    <p>Jr. Puno S/N - Santa Rosa - Chupaca</p>
+
+    <p>WhatsApp: 972 566 158</p>
+
+    <p>© 2025 Todos los derechos reservados.</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
